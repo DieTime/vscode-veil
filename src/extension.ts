@@ -64,11 +64,6 @@ function applyBlur(
   const focusStart = frozenSel.start.line;
   const focusEnd = frozenSel.end.line;
 
-  decoration = vscode.window.createTextEditorDecorationType({
-    textDecoration: css,
-    rangeBehavior: vscode.DecorationRangeBehavior.OpenOpen,
-  });
-
   const ranges: vscode.Range[] = [];
 
   if (focusStart > 0) {
@@ -96,6 +91,11 @@ function applyBlur(
     vscode.window.showErrorMessage("Nothing to veil outside your selection.");
     return;
   }
+
+  decoration = vscode.window.createTextEditorDecorationType({
+    textDecoration: css,
+    rangeBehavior: vscode.DecorationRangeBehavior.OpenOpen,
+  });
 
   editor.setDecorations(decoration, ranges);
   setContext(true);
