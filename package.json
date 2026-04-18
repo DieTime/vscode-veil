@@ -70,7 +70,7 @@
     "lint": "biome lint ./src",
     "format": "biome format --write ./src",
     "check": "biome check --write ./src",
-    "package": "vsce package --no-dependencies",
+    "package": "vsce package",
     "publish": "vsce publish",
     "vscode:prepublish": "npm run check && npm run compile"
   },
