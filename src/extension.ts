@@ -1,6 +1,6 @@
 /**
  * SPDX-FileCopyrightText: 2026 Denis Glazkov <glazzk.off@mail.ru>
- * SPDX-License-Identifier: MIT
+ * SPDX-License-Identifier: ISC
  */
 
 import * as vscode from "vscode";
