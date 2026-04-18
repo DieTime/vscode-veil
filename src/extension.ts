@@ -8,12 +8,12 @@ import * as vscode from "vscode";
 let decoration: vscode.TextEditorDecorationType | undefined;
 
 function setContext(active: boolean): void {
-  vscode.commands.executeCommand("setContext", "codeveil.active", active);
+  vscode.commands.executeCommand("setContext", "code-veil.active", active);
 }
 
 export function activate(context: vscode.ExtensionContext): void {
   context.subscriptions.push(
-    vscode.commands.registerCommand("codeveil.toggle", onToggle),
+    vscode.commands.registerCommand("code-veil.toggle", onToggle),
   );
 }
 
@@ -45,7 +45,7 @@ function onToggle(): void {
 }
 
 function getConfig(): { blur: number; opacity: number } {
-  const cfg = vscode.workspace.getConfiguration("codeveil");
+  const cfg = vscode.workspace.getConfiguration("code-veil");
   return {
     blur: cfg.get<number>("blur", 2),
     opacity: cfg.get<number>("opacity", 0.5),

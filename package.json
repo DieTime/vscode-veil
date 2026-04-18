@@ -1,17 +1,17 @@
 {
-  "name": "codeveil",
+  "name": "code-veil",
   "displayName": "Code Veil",
   "description": "Veil everything outside your selected code block",
   "version": "1.0.0",
   "license": "ISC",
   "author": "Denis Glazkov <glazzk.off@mail.ru>",
-  "homepage": "https://github.com/dietime/vscode-codeveil#readme",
+  "homepage": "https://github.com/dietime/code-veil#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/dietime/vscode-codeveil.git"
+    "url": "https://github.com/dietime/code-veil.git"
   },
   "bugs": {
-    "url": "https://github.com/dietime/vscode-codeveil/issues"
+    "url": "https://github.com/dietime/code-veil/issues"
   },
   "publisher": "glazzkoff",
   "engines": {
@@ -35,13 +35,13 @@
     "configuration": {
       "title": "Code Veil",
       "properties": {
-        "codeveil.blur": {
+        "code-veil.blur": {
           "type": "number",
           "default": 2,
           "minimum": 0,
           "description": "The amount of blur in pixels applied to the non-focused code."
         },
-        "codeveil.opacity": {
+        "code-veil.opacity": {
           "type": "number",
           "default": 0.3,
           "minimum": 0,
@@ -52,15 +52,15 @@
     },
     "commands": [
       {
-        "command": "codeveil.toggle",
+        "command": "code-veil.toggle",
         "title": "Code Veil: Toggle"
       }
     ],
     "keybindings": [
       {
         "key": "escape",
-        "command": "codeveil.toggle",
-        "when": "editorTextFocus && codeveil.active"
+        "command": "code-veil.toggle",
+        "when": "editorTextFocus && code-veil.active"
       }
     ]
   },
